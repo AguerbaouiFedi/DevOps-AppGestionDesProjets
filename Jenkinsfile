@@ -26,10 +26,10 @@ pipeline {
                         set -e
 
                         echo "Building Docker images..."
-                        docker compose build
+                        docker compose -p devops-appgestiondesprojets build
 
                         echo "Deploying application..."
-                        docker compose up -d --remove-orphans
+                        docker compose -p devops-appgestiondesprojets up -d --remove-orphans
                     '''
                 }
             }
@@ -56,7 +56,7 @@ pipeline {
 
                     echo "Deployment verified successfully!"
 
-                    docker compose ps
+                    docker compose -p devops-appgestiondesprojets ps
                 '''
             }
         }
