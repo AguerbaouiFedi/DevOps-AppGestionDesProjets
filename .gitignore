@@ -1,0 +1,18 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Java / Maven
+**/target/
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
